@@ -1,5 +1,3 @@
-# Case Math Privacy Policy
-
 ## We don't collect any personal information using our app! 
 
 Our app is a simple math trainer:
