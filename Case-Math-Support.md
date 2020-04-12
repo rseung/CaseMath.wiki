@@ -1,1 +1,1 @@
-For support in using your app or any ideas for improving the app, please reach out to casemathapp@outlook.com
+For support in using the app or any ideas for improving the app, please reach out to casemathapp@outlook.com
